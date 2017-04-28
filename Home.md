@@ -1,0 +1,64 @@
+# NOTES FOR NEWBIES
+Some of the docs here can be found elsewhere.
+Put here instead for individual purposes only, particularly for newbie like me.
+
+## Geonode USERS TYPE:
+### Users:
+* Unregistered users ( anonymous)
+* Registered users
+		superuser
+		staff
+		active
+### Geonode GROUP TYPE:
+* groups: (example only, we can determine)
+	analysts
+	mappers
+
+DJANGO
+Django Python structure
++ ProjectName
+	-manage.py
+   	+ ProjectName
+		-settings.py
+		-urls.py
+		-views.py
+
+frontend
+all CSS, Javascript, font, and image files locate in static folder
+all HTML files locate in templates folder
+
+backend terms:
+(demo.geonode.org/developer)
+OGC : Open Geospatial Consortium -> define standard
+WMS : Web Map Service -> access maps
+WFS : Web Feature Service -> access vector data
+WCS: Web Coverage Service -> access raster data
+WMC : Web Map Context documents -> sharing maps
+GeoWebCache: mapping engine for mapping tiles. compatible with Google Maps, Bing Maps, and OpenLayers
+CSW: Catalog Service for the Web -> provides publish-discovery (and bind) mechanism for resource management. pycsw implements CSW in python
+
+example to obtain a layer in geonode: URL: /layers/geonode:maumere_buildings_wgs84
+location of base layer path: /usr/src/app/geonode/qgis_layer/tmp6sw0q.shp
+
+BUSINESS LOGIC
+SLDs use by: geoserver
+qml use by: qgis-server 
+
+geosafe
+	ability to run inasafe
+	draw map layer from qgis send instruction to inasafe in back function
+
+When a user upload a layer in geonode:
+1. All coresponding files  will be stored in uploaded folder
+2. Django signal is generated to inform new layer exist
+3. All coresponding files is copied to qgis_layer
+4. Geonode make a request to qgis-server to generate a new project for the layer
+5. qgis-server make qgs project for the related layer. 
+6. qgis-server generate thumbnail and cache under qgis_tiles
+
+
+GIT
+GIT is different from SVN or CVS in the number of repo. Git codes is distributed, whereas SVN is centralised.
+Best practice: having 3 repos. Personal, develop, and master repositories.
+In terms of geonode: 
+

@@ -42,6 +42,7 @@ location of base layer path: /usr/src/app/geonode/qgis_layer/tmp6sw0q.shp
 
 ## BUSINESS LOGIC
 SLDs use by: geoserver
+
 qml use by: qgis-server 
 
 ## geosafe

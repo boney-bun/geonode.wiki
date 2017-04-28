@@ -85,3 +85,7 @@ for every changes, add to the git using: git add <name of file>
 then, commit using: git commit -m <commit message>
 finally, push to the repo: git push origin <name of the branch>
 
+#### PR to UPSTREAM
+* To make a PR to upstream, we have to determine which commit version to be included using cherry-pick: git cherry-pick <commit_sha>
+* Push the branch to the personal repo first: git push origin <name of the branch>
+* request PR to upstream

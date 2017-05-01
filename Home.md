@@ -1,6 +1,6 @@
 # NOTES FOR NEWBIES
 Some of the docs here can be found elsewhere.
-Put here instead for individual purposes only, particularly for newbie like me.
+Put here instead only to make it easier to find.
 
 ## Geonode USERS TYPE:
 ### Users:
@@ -36,6 +36,10 @@ all HTML files locate in templates folder
 * WMC : Web Map Context documents -> sharing maps
 * GeoWebCache: mapping engine for mapping tiles. compatible with Google Maps, Bing Maps, and OpenLayers
 * CSW: Catalog Service for the Web -> provides publish-discovery (and bind) mechanism for resource management. pycsw implements CSW in python
+
+### Styles handle differently in geoserver and qgis-server
+* SLD: Styled Layer Descriptor, used in geoserver
+* QML: QGIS Markup Language (?), used in qgis
 
 example to obtain a layer in geonode: URL: /layers/geonode:maumere_buildings_wgs84
 location of base layer path: /usr/src/app/geonode/qgis_layer/tmp6sw0q.shp

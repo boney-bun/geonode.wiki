@@ -30,7 +30,7 @@ all HTML files locate in templates folder
 ### backend terms:
 (demo.geonode.org/developer)
 * OGC : Open Geospatial Consortium -> define standard
-* WMS : Web Map Service -> access maps
+* WMS : A Web Mapping Service (WMS) is a service hosted on a remote serverWeb Map Service -> access maps
 * WFS : Web Feature Service -> access vector data
 * WCS: Web Coverage Service -> access raster data
 * WMC : Web Map Context documents -> sharing maps
